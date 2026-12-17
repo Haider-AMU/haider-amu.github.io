@@ -5,7 +5,7 @@ position: "Assistant Professor"
 department: "Department of Physics"
 university: "Aligarh Muslim University"
 address: "Department of Physics, Aligarh Muslim University, Aligarh 202002, India"
-email: "haiderjaf@gmail.com"
+email: "hasan.ph@amu.ac.in"
 tagline: "How order emerges, abruptly or gradually, in coupled oscillators, networks and critical systems."
 bio: >-
   My research explores complex behaviour and emergent phenomena in dynamical
@@ -28,4 +28,4 @@ links:
     url: ""
   - label: "AMU profile"
     url: "https://www.amu.ac.in/faculty/physics/haider-hasan-jafri"
-openings: "Students with a background in physics and computation are welcome to write in about PhD positions."
+openings: "Students with a background in physics and computation are welcome to write in about their interests."
