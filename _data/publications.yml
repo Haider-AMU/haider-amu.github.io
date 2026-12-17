@@ -7,7 +7,7 @@
   authors: "A. Quadir, H. H. Jafri"
   venue: "J. Stat. Mech. 043202"
   area: "soc"
-  doi: ""
+  doi: ""10.1088/1742-5468/ae5a17
   arxiv: ""
   pdf: ""
   selected: true
@@ -25,7 +25,7 @@
   authors: "R. Varshney, A. A. Khatun, H. H. Jafri"
   venue: "J. Comput. Sci. 83, 102469"
   area: "es"
-  doi: ""
+  doi: "10.1016/j.jocs.2024.102469"
   arxiv: ""
   pdf: ""
 - year: 2024
@@ -48,9 +48,9 @@
 - year: 2024
   title: "Collective dynamics of coupled Lorenz oscillators near Hopf boundary: Intermittency and chimera states"
   authors: "A. A. Khatun, Y. A. Saeed, N. Punetha, H. H. Jafri"
-  venue: "[journal and volume to confirm]"
+  venue: "Phys. Rev. E 109, 034208"
   area: "chimera"
-  doi: ""
+  doi: ""https://doi.org/10.1103/PhysRevE.109.034208
   arxiv: ""
   pdf: ""
 - year: 2024
@@ -58,7 +58,7 @@
   authors: "A. Quadir, R. Chhimpa, H. H. Jafri, A. C. Yadav"
   venue: "Eur. Phys. J. B 97, 152"
   area: "soc"
-  doi: ""
+  doi: "https://doi.org/10.1140/epjb/s10051-024-00794-1"
   arxiv: ""
   pdf: ""
 - year: 2022
