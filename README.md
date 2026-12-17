@@ -12,4 +12,4 @@ coupled oscillators, networks and critical systems. My main research areas are:
 - Self-organized criticality
 
 **Website:** https://haider-amu.github.io  
-**Email:** haiderjaf@gmail.com
+**Email:** hasan.ph@amu.ac.in
