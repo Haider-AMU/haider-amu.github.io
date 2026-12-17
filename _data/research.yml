@@ -3,7 +3,7 @@
 # chimera, interdependent, sandpile, kuramoto, lorenz, powerlaw, star.
 - id: "gs"
   title: "Generalized synchronization"
-  equation: "y = Φ(x)"
+  equation: '$y = \Phi(x)$'
   motif: "generalized"
   status: ""
   summary: >-
@@ -14,7 +14,7 @@
     multiplicative noise.
 - id: "es"
   title: "Explosive synchronization"
-  equation: "r jumps at λc"
+  equation: '$r$ jumps at $\lambda_c$'
   motif: "hysteresis"
   status: ""
   summary: >-
@@ -33,7 +33,7 @@
     near the Hopf boundary, and how linear augmentation can control them.
 - id: "networks"
   title: "Resilience in interdependent networks"
-  equation: "G₁ ⇄ G₂"
+  equation: '$G_1 = G_2$'
   motif: "interdependent"
   status: "Ongoing"
   summary: >-
@@ -42,7 +42,7 @@
     properties keep them stable.
 - id: "soc"
   title: "Self-organized criticality"
-  equation: "P(s) ∼ s^(−τ)"
+  equation: '$P(x) \sim x^{-\tau_x}$' 
   motif: "sandpile"
   status: ""
   summary: >-

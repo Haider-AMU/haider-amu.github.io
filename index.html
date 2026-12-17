@@ -15,7 +15,7 @@ heading: "Dr Haider Hasan Jafri"
     {% for a in site.data.research %}
       {%- assign n = site.data.publications | where: "area", a.id | size -%}
       <a class="card area-card" href="{{ '/research/' | relative_url }}#{{ a.id }}">
-        <code>{{ a.equation }}</code>
+        <span class="eq">{{ a.equation }}</span>
         <span class="area-title">{{ a.title }}</span>
         <span class="muted small">{% if n > 0 %}{{ n }} paper{% if n > 1 %}s{% endif %}{% else %}{{ a.status | default: "Ongoing" }}{% endif %}</span>
       </a>

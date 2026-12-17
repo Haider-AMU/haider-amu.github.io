@@ -1,5 +1,5 @@
 {%- assign p = include.p -%}
-<article class="paper" data-area="{{ p.area }}">
+<article class="paper" data-area="{{ p.area }}"{% if p.preprint %} data-preprint="true"{% endif %}>
   <span class="year">{{ p.year }}</span>
   <div class="paper-body">
     <span class="paper-title">{{ p.title }}</span>
@@ -11,5 +11,6 @@
     </span>
   </div>
   {%- assign r = site.data.research | where: "id", p.area | first -%}
+  {% if p.preprint %}<span class="tag tag-preprint">Preprint</span>{% endif %}
   {% if include.tag %}<span class="tag">{{ r.title | default: p.area }}</span>{% endif %}
 </article>

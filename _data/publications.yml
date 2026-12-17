@@ -7,19 +7,39 @@
   authors: "A. Quadir, H. H. Jafri"
   venue: "J. Stat. Mech. 043202"
   area: "soc"
+  preprint: true
   doi: "10.1088/1742-5468/ae5a17"
   arxiv: ""
   pdf: ""
   selected: true
+- year: 2026
+  title: "Fitness Fluctuations and Correlation Time Scaling in the Barycentric Bak-Sneppen Model"
+  authors: "A. Quadir, H. H. Jafri"
+  venue: ""
+  area: "soc"
+  preprint: true
+  doi: ""
+  arxiv: "https://doi.org/10.48550/arXiv.2601.02027"
+  pdf: ""
 - year: 2024
   title: "Explosive synchronization in coupled stars"
   authors: "R. Varshney, K. Manchanda, H. H. Jafri"
   venue: "Phys. Rev. E 110, 064215"
   area: "es"
   doi: "10.1103/PhysRevE.110.064215"
-  arxiv: "2405.12516"
+  arxiv: ""
   pdf: ""
   selected: true
+- year: 2024
+  title: "Scaling of Extreme Events in 2d BTW Sandpile"
+  authors: "A. Quadir, H. H. Jafri"
+  venue: ""
+  area: "soc"
+  preprint: true
+  doi: ""
+  arxiv: "https://doi.org/10.48550/arXiv.2410.05705
+"
+  pdf: ""
 - year: 2024
   title: "Explosive synchronization in interacting star networks"
   authors: "R. Varshney, A. A. Khatun, H. H. Jafri"
@@ -31,9 +51,9 @@
 - year: 2024
   title: "Augmented dynamics of nonlinear systems: A review"
   authors: "N. Punetha, A. A. Khatun, H. H. Jafri, A. Prasad, M. D. Shrimali"
-  venue: "EPL 145, 13001"
+  venue: "Europhys. Lett. 145, 13001"
   area: "chimera"
-  doi: ""
+  doi: "10.1209/0295-5075/ad0bc7"
   arxiv: ""
   pdf: ""
   selected: true
@@ -82,8 +102,17 @@
   authors: "A. A. Khatun, H. H. Jafri"
   venue: "Commun. Nonlinear Sci. Numer. Simul. 95, 105661"
   area: "chimera"
-  doi: ""
+  doi: "https://doi.org/10.1016/j.cnsns.2020.105661"
   arxiv: ""
+  pdf: ""
+- year: 2029
+  title: "Occurrence and stability of chimera states in multivariable coupled flows "
+  authors: "A. A. Khatun, H. H. Jafri"
+  venue: ""
+  area: "chimera"
+  preprint: true
+  doi: ""
+  arxiv: "https://doi.org/10.48550/arXiv.1903.02739"
   pdf: ""
 - year: 2016
   title: "Generalized synchrony of coupled stochastic processes with multiplicative noise"
@@ -102,11 +131,11 @@
   arxiv: ""
   pdf: ""
 - year: 2012
-  title: "Sensitivity of dynamics to numerical precision in adiabatically driven maps"
+  title: "Phantom instabilities in adiabatically driven systems: Dynamical sensitivity to computational precision"
   authors: "H. H. Jafri, T. U. Singh, R. Ramaswamy"
   venue: "Chaos 22, 033103"
   area: "gs"
-  doi: ""
+  doi: " https://doi.org/10.1063/1.4732542"
   arxiv: ""
   pdf: ""
 - year: 2010

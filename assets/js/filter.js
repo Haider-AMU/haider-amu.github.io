@@ -1,12 +1,16 @@
-// Topic filter for the Publications page. Also reads ?area=soc from the URL.
+// Topic filter for the Publications page. Also reads ?area=soc or ?area=preprint from the URL.
 (function () {
   var chips = document.querySelectorAll('.chip');
   var papers = document.querySelectorAll('.paper');
   var count = document.getElementById('pub-count');
+  function isPreprint(p) {
+    return p.getAttribute('data-preprint') === 'true' || p.querySelector('.tag-preprint') !== null;
+  }
   function apply(area) {
     var n = 0;
     papers.forEach(function (p) {
-      var show = area === 'all' || p.getAttribute('data-area') === area;
+      var show = area === 'all'
+        || (area === 'preprint' ? isPreprint(p) : p.getAttribute('data-area') === area);
       p.hidden = !show; if (show) n++;
     });
     chips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-filter') === area); });

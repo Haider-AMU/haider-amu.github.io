@@ -83,7 +83,9 @@ code, .mono { font-family: var(--mono); font-size: 13px; }
 /* ---------- Home ---------- */
 .area-card { padding: 22px; display: flex; flex-direction: column; gap: 10px; color: var(--text); transition: border-color .2s, transform .2s; }
 .area-card:hover { text-decoration: none; border-color: var(--teal-bright); transform: translateY(-2px); color: var(--text); }
-.area-card code { color: var(--teal); }
+.eq { font-family: var(--mono); font-size: 14px; color: var(--teal); }
+.eq .katex { font-size: 1.1em; }
+.kicker .katex { font-size: 1.4em; }
 .area-title { font-weight: 600; font-size: 16px; line-height: 1.3; }
 .recent { display: flex; flex-direction: column; gap: 14px; margin: 14px 0; }
 .recent .paper-title { font-size: 15px; }
@@ -111,7 +113,6 @@ code, .mono { font-family: var(--mono); font-size: 13px; }
 .area-full { display: flex; flex-wrap: wrap; gap: 32px; padding: 28px; scroll-margin-top: 24px; }
 .area-art { flex: 0 0 260px; height: 200px; background: var(--navy-2); border-radius: var(--radius); position: relative; overflow: hidden; }
 .area-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-.area-text code { color: var(--teal); }
 .area-text h2 { font-size: 24px; }
 .area-text p { font-size: 15px; line-height: 1.65; color: #334155; }
 .key-papers { margin: 0; padding-left: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
@@ -132,6 +133,11 @@ code, .mono { font-family: var(--mono); font-size: 13px; }
 .tag { align-self: flex-start; flex: 0 0 auto; padding: 4px 10px; border-radius: 999px; background: var(--teal-wash); color: #134e4a; font-size: 12px; white-space: nowrap; }
 .tag-amber { background: var(--amber-wash); color: #78350f; }
 .tag-grey { background: var(--line); color: #334155; }
+.chip-sep { width: 1px; align-self: stretch; background: var(--line); margin: 0 6px; }
+.chip-preprint { border: 1px dashed var(--amber); color: #92400e; background: var(--amber-wash); }
+.chip-preprint:hover { border-color: #b45309; }
+.chip-preprint[aria-pressed="true"] { background: var(--amber); border: 1px solid var(--amber); color: #fff; }
+.tag-preprint { background: var(--amber-wash); color: #78350f; border: 1px dashed var(--amber); }
 
 /* ---------- Talks and CV ---------- */
 .talks { gap: 0; }
