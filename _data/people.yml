@@ -4,8 +4,8 @@
 current:
   - name: "S M Shariq Tahir"
     url: ""
-    thesis: "[Thesis title]"
-    awarded: "In progress, 2023-Continue"
+    thesis: "Understanding Emergent Behaviour in Complex Networks"
+    awarded: "In progress, 2024-Continue"
     position: "PhD student"
 
 alumni:
@@ -18,14 +18,14 @@ alumni:
     url: ""
     thesis: "Collective Dynamics of Oscillator Networks: Explosive Synchronization and Amplitude Death"
     awarded: "Nov 2025"
-    position: "[Current position]"
+    position: "U. P. Secondary Education Department, India"
   - name: "Yusra A M Saeed"
     url: ""
     thesis: "Chaotic Oscillators on Complex Networks: Intermittency and Explosive Transitions"
     awarded: "Aug 2025"
-    position: "Assitant Professor, Taiz University, Yemen"
+    position: "Assistant Professor, Taiz University, Yemen"
   - name: "Anjuman Ara Khatun"
     url: ""
     thesis: "Emergent Dynamics in Oscillator Networks: Chimera States and Explosive Synchronization"
-    awarded: "[Mon] 2022"
+    awarded: "Oct 2022"
     position: "Postdoctoral Fellow, IIIT Bengaluru"
