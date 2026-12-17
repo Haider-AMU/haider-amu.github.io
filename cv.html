@@ -1,0 +1,23 @@
+---
+layout: default
+title: "CV"
+permalink: /cv/
+kicker: "curriculum vitae"
+heading: "Curriculum vitae"
+lead: "Positions, education and fellowships."
+hero_motif: "lorenz"
+---
+<section class="section cv-top">
+  <p>A short summary is below. The full CV, with all publications and talks, is available as a PDF.</p>
+  <a class="btn btn-solid" href="{{ site.data.cv.pdf | relative_url }}">Download CV (PDF)</a>
+</section>
+<section class="grid grid-cv">
+  {% for sec in site.data.cv.sections %}
+    <div class="card cv-block">
+      <h2>{{ sec.title }}</h2>
+      {% for it in sec.items %}
+        <div class="cv-row"><span class="mono muted">{{ it.when }}</span><span>{{ it.what }}</span></div>
+      {% endfor %}
+    </div>
+  {% endfor %}
+</section>

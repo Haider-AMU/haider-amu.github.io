@@ -1,0 +1,32 @@
+# Short CV. The full PDF goes at assets/cv/cv.pdf (use a public version
+# without date of birth or phone number).
+pdf: "assets/cv/cv.pdf"
+sections:
+  - title: "Employment"
+    items:
+      - when: "2014 – now"
+        what: "Assistant Professor, Department of Physics, Aligarh Muslim University"
+      - when: "2013"
+        what: "Assistant Professor, SGTB Khalsa College, University of Delhi"
+  - title: "Education"
+    items:
+      - when: "2014"
+        what: "PhD, Jawaharlal Nehru University, New Delhi. Thesis: <i>Generalized Synchronization in Coupled Systems</i> (advisor: Prof. Ram Ramaswamy)"
+      - when: "2005"
+        what: "M.Sc. Physics, Aligarh Muslim University"
+      - when: "2003"
+        what: "B.Sc. (Hons.), Aligarh Muslim University"
+  - title: "Fellowships"
+    items:
+      - when: "2014"
+        what: "Dr D S Kothari Postdoctoral Fellowship, UGC"
+      - when: "2007"
+        what: "Junior Research Fellowship, CSIR"
+      - when: "2003"
+        what: "University P.G. Merit Scholarship, AMU"
+  - title: "Computing"
+    items:
+      - when: "Languages"
+        what: "FORTRAN, C++, Python"
+      - when: "Packages"
+        what: "MATLAB, Maple"

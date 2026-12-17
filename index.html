@@ -1,0 +1,68 @@
+---
+layout: default
+title: "Home"
+home: true
+kicker: "dθᵢ/dt = ωᵢ + λ Σⱼ Aᵢⱼ sin(θⱼ − θᵢ)"
+heading: "Dr Haider Hasan Jafri"
+---
+{% include motif.html name="sandpile" class="bg bg-home-sandpile" opacity="0.2" %}
+{% include motif.html name="kuramoto" class="bg bg-home-kuramoto" opacity="0.2" %}
+{% include motif.html name="lorenz" class="bg bg-home-lorenz" opacity="0.12" %}
+
+<section class="section">
+  <h2>Research thrust areas</h2>
+  <div class="grid grid-areas">
+    {% for a in site.data.research %}
+      {%- assign n = site.data.publications | where: "area", a.id | size -%}
+      <a class="card area-card" href="{{ '/research/' | relative_url }}#{{ a.id }}">
+        <code>{{ a.equation }}</code>
+        <span class="area-title">{{ a.title }}</span>
+        <span class="muted small">{% if n > 0 %}{{ n }} paper{% if n > 1 %}s{% endif %}{% else %}{{ a.status | default: "Ongoing" }}{% endif %}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section two-col">
+  <div>
+    <h2>Recent papers</h2>
+    <div class="recent">
+      {% for p in site.data.publications limit: 4 %}
+        <p><span class="paper-title">{{ p.title }}</span><br><span class="muted small">{{ p.authors }} · <i>{{ p.venue }}</i> ({{ p.year }})</span></p>
+      {% endfor %}
+    </div>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a>
+
+    <h2 class="spaced">Latest</h2>
+    <ul class="news">
+      {% for n in site.data.news limit: 4 %}
+        <li><span class="mono muted">{{ n.date }}</span><span>{{ n.text }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <figure class="feature">
+    {% include motif.html name="hysteresis" class="feature-art" opacity="0.9" %}
+    <figcaption class="muted small">Explosive synchronization: the order parameter r jumps up on the forward branch and drops at a different coupling on the way back (hysteresis).</figcaption>
+  </figure>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Group</h2>
+    <a class="more" href="{{ '/group/' | relative_url }}">Openings for PhD students →</a>
+  </div>
+  <h3 class="label">Current students</h3>
+  <div class="grid grid-people">
+    {% for s in site.data.people.current %}{% include scholar.html s=s %}{% endfor %}
+  </div>
+  <h3 class="label">PhD alumni</h3>
+  <div class="grid grid-people">
+    {% for s in site.data.people.alumni %}{% include scholar.html s=s %}{% endfor %}
+  </div>
+  <p class="muted small">A name in teal links to that scholar's own webpage.</p>
+</section>
+
+<section class="section links-row">
+  <a href="mailto:{{ site.data.profile.email }}">Email</a>
+  {% for l in site.data.profile.links %}{% if l.url != "" %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endif %}{% endfor %}
+</section>

@@ -1,0 +1,27 @@
+{%- comment -%}
+  Dark banner at the top of every page. The home page sets `home: true`
+  in its front matter and gets the large version.
+{%- endcomment -%}
+<header class="hero{% if page.home %} hero-home{% endif %}">
+  {% if page.home %}
+    {% include motif.html name="lorenz" class="hero-lorenz" theme="dark" opacity="0.18" %}
+    {% include motif.html name="star" class="hero-star" theme="dark" opacity="0.9" %}
+  {% elsif page.hero_motif %}
+    {% include motif.html name=page.hero_motif class="hero-art" theme="dark" opacity="0.3" %}
+  {% endif %}
+  {% include nav.html %}
+  <div class="container hero-text">
+    <p class="kicker">{{ page.kicker }}</p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.home %}
+      <p class="lead">{{ site.data.profile.tagline }}</p>
+      <p class="meta">{{ site.data.profile.position }}, {{ site.data.profile.department }}, {{ site.data.profile.university }}</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Explore research</a>
+        <a class="btn btn-ghost" href="{{ '/group/' | relative_url }}">Join the group</a>
+      </div>
+    {% elsif page.lead %}
+      <p class="lead">{{ page.lead }}</p>
+    {% endif %}
+  </div>
+</header>

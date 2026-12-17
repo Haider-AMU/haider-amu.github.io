@@ -1,0 +1,52 @@
+# One entry per research area. `id` must match the `area` field used in
+# publications.yml. `motif` picks the animation: generalized, hysteresis,
+# chimera, interdependent, sandpile, kuramoto, lorenz, powerlaw, star.
+- id: "gs"
+  title: "Generalized synchronization"
+  equation: "y = Φ(x)"
+  motif: "generalized"
+  status: ""
+  summary: >-
+    A driven system synchronizes with its drive when a deterministic relation
+    links their states. We study strong and weak generalized synchrony in
+    chaotically forced flows and maps, the routes between them (intermittency,
+    blowout bifurcations) and generalized synchrony in stochastic systems with
+    multiplicative noise.
+- id: "es"
+  title: "Explosive synchronization"
+  equation: "r jumps at λc"
+  motif: "hysteresis"
+  status: ""
+  summary: >-
+    Sudden, discontinuous transitions from incoherence to full synchrony, with
+    hysteresis between the forward and backward branches. We study star and
+    coupled-star networks, Lorenz ensembles and the effect of noise, with
+    applications to neural networks and power grids.
+- id: "chimera"
+  title: "Chimera states"
+  equation: "coherent | incoherent"
+  motif: "chimera"
+  status: ""
+  summary: >-
+    Coexistence of synchronized and disordered groups in ensembles of identical
+    oscillators. We study chimeras in multivariable Rössler and Lorenz systems
+    near the Hopf boundary, and how linear augmentation can control them.
+- id: "networks"
+  title: "Resilience in interdependent networks"
+  equation: "G₁ ⇄ G₂"
+  motif: "interdependent"
+  status: "Ongoing"
+  summary: >-
+    How coupled networks such as power and communication grids withstand
+    disruptions and cascading failures, and which structural and functional
+    properties keep them stable.
+- id: "soc"
+  title: "Self-organized criticality"
+  equation: "P(s) ∼ s^(−τ)"
+  motif: "sandpile"
+  status: ""
+  summary: >-
+    Systems that drive themselves to a critical state. Using sandpile and
+    related models we study avalanche scaling, finite-size effects, noisy drive
+    and extreme events, with links to earthquakes, markets and ecological
+    collapse.

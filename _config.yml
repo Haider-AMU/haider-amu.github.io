@@ -1,0 +1,18 @@
+# ------------------------------------------------------------------
+# Site settings. After you create the GitHub repository, set `url`
+# to https://YOUR-GITHUB-USERNAME.github.io
+# If the repository is NOT named YOUR-GITHUB-USERNAME.github.io,
+# also set baseurl to "/repository-name".
+# ------------------------------------------------------------------
+title: "Dr Haider Hasan Jafri"
+description: "Nonlinear dynamics group, Department of Physics, Aligarh Muslim University"
+url: "https://haider-amu.github.io"
+baseurl: ""
+
+markdown: kramdown
+exclude:
+  - README.md
+  - LICENSE
+  - assets/cv/README.txt
+  - assets/img/README.txt
+  - assets/papers/README.txt

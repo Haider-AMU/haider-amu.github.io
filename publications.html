@@ -1,0 +1,25 @@
+---
+layout: default
+title: "Publications"
+permalink: /publications/
+kicker: "journal articles · preprints"
+heading: "Publications"
+lead: "Peer-reviewed papers, newest first. Filter by research theme."
+hero_motif: "powerlaw"
+scripts:
+  - /assets/js/filter.js
+---
+{% include motif.html name="lorenz" class="bg bg-pubs-lorenz" opacity="0.08" %}
+<section class="section">
+  <div class="chips" role="group" aria-label="Filter by topic">
+    <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+    {% for a in site.data.research %}
+      {%- assign n = site.data.publications | where: "area", a.id | size -%}
+      {% if n > 0 %}<button type="button" class="chip" data-filter="{{ a.id }}" aria-pressed="false">{{ a.title }}</button>{% endif %}
+    {% endfor %}
+  </div>
+  <p class="muted small" id="pub-count">{{ site.data.publications | size }} papers</p>
+  <div class="papers">
+    {% for p in site.data.publications %}{% include paper.html p=p tag=true %}{% endfor %}
+  </div>
+</section>

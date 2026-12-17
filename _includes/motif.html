@@ -1,0 +1,8 @@
+{%- comment -%}
+  An animated research motif drawn by assets/js/motifs.js.
+  name:    sandpile | kuramoto | chimera | lorenz | hysteresis | powerlaw | star | interdependent | generalized
+  class:   CSS class that sets its size and position (see style.css, "Background motifs")
+  theme:   light (default) or dark
+  opacity: 0 to 1
+{%- endcomment -%}
+<div class="motif {{ include.class }}" data-motif="{{ include.name }}" data-theme="{{ include.theme | default: 'light' }}" style="opacity: {{ include.opacity | default: 0.15 }}" aria-hidden="true"></div>

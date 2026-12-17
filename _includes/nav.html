@@ -1,0 +1,9 @@
+<nav class="container nav" aria-label="Main">
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.data.profile.short_name }}</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+  <div class="nav-links" id="nav-links">
+    {% for item in site.data.navigation %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </div>
+</nav>

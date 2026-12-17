@@ -1,0 +1,19 @@
+---
+layout: default
+title: "Talks"
+permalink: /talks/
+kicker: "conferences · schools · seminars"
+heading: "Talks and lectures"
+lead: "Invited talks, contributed talks and summer-school lectures."
+hero_motif: "chimera"
+---
+{% include motif.html name="kuramoto" class="bg bg-talks-kuramoto" opacity="0.15" %}
+<section class="section talks">
+  {% for t in site.data.talks %}
+    <div class="talk">
+      <span class="year">{{ t.year }}</span>
+      <span class="talk-body">{{ t.event }}<br><span class="muted small">{{ t.place }}</span></span>
+      <span class="tag{% if t.kind != 'Talk' and t.kind != 'Poster' %} tag-amber{% else %} tag-grey{% endif %}">{{ t.kind }}</span>
+    </div>
+  {% endfor %}
+</section>

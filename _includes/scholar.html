@@ -1,0 +1,12 @@
+<article class="card scholar">
+  {% if include.s.url and include.s.url != "" %}
+    <a class="scholar-name linked" href="{{ include.s.url }}" target="_blank" rel="noopener">{{ include.s.name }} <span aria-hidden="true">↗</span></a>
+  {% else %}
+    <span class="scholar-name">{{ include.s.name }}</span>
+  {% endif %}
+  <p class="thesis">{{ include.s.thesis }}</p>
+  <div class="scholar-meta">
+    <span><b>{% if include.s.awarded == "In progress" %}PhD:{% else %}PhD awarded:{% endif %}</b> {{ include.s.awarded }}</span>
+    <span><b>Now:</b> {{ include.s.position }}</span>
+  </div>
+</article>

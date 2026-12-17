@@ -1,0 +1,38 @@
+---
+layout: default
+title: "Group"
+permalink: /group/
+kicker: "coupled · together"
+heading: "Research group"
+lead: "PhD scholars, past and present, and where they are now."
+hero_motif: "kuramoto"
+---
+{% include motif.html name="sandpile" class="bg bg-group-sandpile" opacity="0.15" %}
+{% assign pr = site.data.profile %}
+<section class="card pi">
+  {% if pr.photo and pr.photo != "" %}
+    <img class="avatar" src="{{ pr.photo | relative_url }}" alt="{{ pr.name }}">
+  {% else %}
+    <div class="avatar avatar-initials" aria-hidden="true">{{ pr.initials }}</div>
+  {% endif %}
+  <div>
+    <h2>{{ pr.name }}</h2>
+    <p class="muted">Principal investigator · {{ pr.position }}, {{ pr.department }}, {{ pr.university }}</p>
+    <p>{{ pr.openings }} <a href="mailto:{{ pr.email }}">{{ pr.email }}</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Current students</h2>
+  <div class="grid grid-people">
+    {% for s in site.data.people.current %}{% include scholar.html s=s %}{% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <h2>PhD alumni</h2>
+  <div class="grid grid-people">
+    {% for s in site.data.people.alumni %}{% include scholar.html s=s %}{% endfor %}
+  </div>
+  <p class="muted small">A name in teal links to that scholar's own webpage.</p>
+</section>

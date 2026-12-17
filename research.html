@@ -1,0 +1,31 @@
+---
+layout: default
+title: "Research"
+permalink: /research/
+kicker: "dynamics · networks · criticality"
+heading: "Research thrust areas"
+lead: "Five connected themes on how collective behaviour emerges in nonlinear systems."
+hero_motif: "hysteresis"
+---
+{% for a in site.data.research %}
+  {%- assign papers = site.data.publications | where: "area", a.id -%}
+  <section class="card area-full" id="{{ a.id }}">
+    <div class="area-art">
+      {% include motif.html name=a.motif class="fill" theme="dark" opacity="1" %}
+    </div>
+    <div class="area-text">
+      <code>{{ a.equation }}</code>
+      <h2>{{ a.title }}</h2>
+      <p>{{ a.summary }}</p>
+      <h3 class="label">Key papers</h3>
+      <ul class="key-papers">
+        {% for p in papers limit: 3 %}
+          <li>{{ p.title }} — <i>{{ p.venue }}</i> ({{ p.year }})</li>
+        {% else %}
+          <li class="muted">Papers coming soon.</li>
+        {% endfor %}
+      </ul>
+      {% if papers.size > 3 %}<a class="more" href="{{ '/publications/' | relative_url }}?area={{ a.id }}">All {{ papers.size }} papers →</a>{% endif %}
+    </div>
+  </section>
+{% endfor %}

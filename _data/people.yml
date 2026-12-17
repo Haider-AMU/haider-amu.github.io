@@ -1,0 +1,31 @@
+# Research group. To add a scholar, copy one block.
+# url: their own webpage. Leave "" and the name shows as plain text.
+# awarded: month and year, e.g. "Nov 2025" (current students: "In progress").
+current:
+  - name: "S M Shariq Tahir"
+    url: ""
+    thesis: "[Thesis title]"
+    awarded: "In progress"
+    position: "PhD student, AMU Aligarh"
+
+alumni:
+  - name: "Abdul Quadir"
+    url: "https://quaabd.github.io"
+    thesis: "Emergent Phenomena in Self-organized Critical Systems: Scaling and Universality"
+    awarded: "[Mon] 2024"
+    position: "Postdoctoral Research Fellow, Guangdong Technion – Israel Institute of Technology, China"
+  - name: "Ruby Varshney"
+    url: ""
+    thesis: "Collective Dynamics of Oscillator Networks: Explosive Synchronization and Amplitude Death"
+    awarded: "[Mon] 2024"
+    position: "[Current position]"
+  - name: "Yusra A M Saeed"
+    url: ""
+    thesis: "Chaotic Oscillators on Complex Networks: Intermittency and Explosive Transitions"
+    awarded: "[Mon] 2024"
+    position: "Taiz University, Yemen"
+  - name: "Anjuman Ara Khatun"
+    url: ""
+    thesis: "Emergent Dynamics in Oscillator Networks: Chimera States and Explosive Synchronization"
+    awarded: "[Mon] 2022"
+    position: "IIIT Bengaluru"

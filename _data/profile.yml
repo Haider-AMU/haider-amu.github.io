@@ -1,0 +1,31 @@
+# Basic information shown on the home page, the Group page and the footer.
+name: "Dr Haider Hasan Jafri"
+short_name: "Nonlinear Dynamics Group · AMU"
+position: "Assistant Professor"
+department: "Department of Physics"
+university: "Aligarh Muslim University"
+address: "Department of Physics, Aligarh Muslim University, Aligarh 202002, India"
+email: "haiderjaf@gmail.com"
+tagline: "How order emerges, abruptly or gradually, in coupled oscillators, networks and critical systems."
+bio: >-
+  My research explores complex behaviour and emergent phenomena in dynamical
+  systems, with a focus on synchronization, resilience and criticality in
+  networked systems. I did my PhD at Jawaharlal Nehru University with
+  Prof. Ram Ramaswamy and joined AMU in 2014.
+# Put a square photo at assets/img/profile.jpg and keep this line.
+# Delete the line (or leave it empty) to show initials instead.
+photo: ""
+initials: "HJ"
+# Profile links. Leave a value empty ("") to hide that link.
+links:
+  - label: "Google Scholar"
+    url: ""
+  - label: "arXiv"
+    url: "https://arxiv.org/search/?searchtype=author&query=Jafri%2C+Haider+Hasan"
+  - label: "ResearchGate"
+    url: ""
+  - label: "ORCID"
+    url: ""
+  - label: "AMU profile"
+    url: "https://www.amu.ac.in/faculty/physics/haider-hasan-jafri"
+openings: "Students with a background in physics and computation are welcome to write in about PhD positions."
