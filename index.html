@@ -58,11 +58,11 @@ heading: "Dr Haider Hasan Jafri"
     <h2>Group</h2>
     <a class="more" href="{{ '/group/' | relative_url }}">Openings for PhD students →</a>
   </div>
-  <h3 class="label">Current students</h3>
+  <h3 class="label">Current</h3>
   <div class="grid grid-people">
     {% for s in site.data.people.current %}{% include scholar.html s=s %}{% endfor %}
   </div>
-  <h3 class="label">PhD alumni</h3>
+  <h3 class="label">Past</h3>
   <div class="grid grid-people">
     {% for s in site.data.people.alumni %}{% include scholar.html s=s %}{% endfor %}
   </div>
