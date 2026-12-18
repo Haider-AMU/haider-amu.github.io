@@ -15,17 +15,31 @@ bio: >-
 # Put a square photo at assets/img/profile.jpg and keep this line.
 # Delete the line (or leave it empty) to show initials instead.
 photo: ""
-initials: "HJ"
+initials: "HHJ"
 # Profile links. Leave a value empty ("") to hide that link.
+# Profile links. Leave url "" to hide a link.
+# icon: Academicons (ai ai-...) or Font Awesome (fa-solid fa-...)
+# image: optional logo file instead of an icon, e.g. "assets/img/amu-logo.png"
 links:
   - label: "Google Scholar"
-    url: ""
+    url: "https://scholar.google.com/citations?user=PUT-ID-HERE"
+    icon: "ai ai-google-scholar"
   - label: "arXiv"
-    url: "https://arxiv.org/search/?searchtype=author&query=Jafri%2C+Haider+Hasan"
+    url: "http://arxiv.org/a/jafri_h_1"
+    icon: "ai ai-arxiv"
   - label: "ResearchGate"
     url: ""
+    icon: "ai ai-researchgate"
   - label: "ORCID"
     url: ""
+    icon: "ai ai-orcid"
   - label: "AMU profile"
     url: "https://www.amu.ac.in/faculty/physics/haider-hasan-jafri"
+    icon: "fa-solid fa-building-columns"
+    image: ""
 openings: "Students with a background in physics and computation are welcome to write in about their interests."
+
+welcome: >-
+  Welcome. Fireflies flash in unison, neurons fire together and sandpiles slide
+  in sudden avalanches, with no one in charge. I am Haider, and I spend my time
+  asking how such order appears, sometimes gently and sometimes all at once.

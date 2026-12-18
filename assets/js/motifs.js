@@ -84,7 +84,7 @@
         for (var i = 0; i < N; i++) dot(c, x0 + R * Math.cos(th[i]), y0 + R * Math.sin(th[i]), Math.max(3, R * 0.07), om[i] > 0 ? p.a : p.b);
         line(c, [[x0, y0], [x0 + R * r * Math.cos(psi), y0 + R * r * Math.sin(psi)]], p.ink, 2);
         dot(c, x0, y0, 3, p.ink);
-        label(c, 'r = ' + r.toFixed(2), x0, y0 + R + 22, p.ink, Math.max(11, R * 0.12), 'center');
+        label(c, 'r = ' + r.toFixed(2), x0, y0 + R + 18, p.ink, Math.max(11, R * 0.14), 'center');
       },
       warm: 60
     };

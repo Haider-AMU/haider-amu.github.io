@@ -9,6 +9,12 @@ heading: "Dr Haider Hasan Jafri"
 {% include motif.html name="kuramoto" class="bg bg-home-kuramoto" opacity="0.2" %}
 {% include motif.html name="lorenz" class="bg bg-home-lorenz" opacity="0.12" %}
 
+<section class="welcome">
+  {% include motif.html name="kuramoto" class="welcome-art" opacity="0.55" %}
+  <p class="welcome-eyebrow">Welcome</p>
+  <p class="welcome-text">{{ site.data.profile.welcome | remove_first: "Welcome. " }}</p>
+</section>
+
 <section class="section">
   <h2>Research thrust areas</h2>
   <div class="grid grid-areas">
@@ -63,6 +69,11 @@ heading: "Dr Haider Hasan Jafri"
 </section>
 
 <section class="section links-row">
-  <a href="mailto:{{ site.data.profile.email }}">Email</a>
-  {% for l in site.data.profile.links %}{% if l.url != "" %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endif %}{% endfor %}
+  <a class="icon-link" href="mailto:{{ site.data.profile.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Email</span></a>
+  {% for l in site.data.profile.links %}{% if l.url != "" %}
+    <a class="icon-link" href="{{ l.url }}" target="_blank" rel="noopener">
+      {% if l.image and l.image != "" %}<img src="{{ l.image | relative_url }}" alt="" aria-hidden="true">{% else %}<i class="{{ l.icon }}" aria-hidden="true"></i>{% endif %}
+      <span>{{ l.label }}</span>
+    </a>
+  {% endif %}{% endfor %}
 </section>

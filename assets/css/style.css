@@ -95,6 +95,41 @@ code, .mono { font-family: var(--mono); font-size: 13px; }
 .feature { margin: 0; display: flex; flex-direction: column; gap: 10px; position: sticky; top: 24px; }
 .motif.feature-art { position: relative; width: 100%; aspect-ratio: 4 / 3; }
 .links-row { flex-direction: row; flex-wrap: wrap; gap: 12px 24px; font-size: 15px; }
+.icon-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); }
+.icon-link:hover { border-color: var(--teal-bright); color: var(--teal); text-decoration: none; }
+.icon-link i { font-size: 18px; color: var(--teal); width: 20px; text-align: center; }
+.icon-link img { width: 20px; height: 20px; object-fit: contain; }
+/* ---------- Welcome card (home page) ---------- */
+.welcome {
+  position: relative; overflow: hidden;
+  padding: 36px 220px 36px 44px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 45%, #fffbeb 100%);
+  border: 1px solid #ccfbf1;
+  box-shadow: 0 10px 30px -18px rgba(15, 118, 110, 0.45);
+  animation: rise 0.9s ease-out both;
+}
+.welcome::before {
+  content: "\201C"; position: absolute; left: 18px; top: -18px;
+  font-family: Georgia, serif; font-size: 140px; line-height: 1; color: var(--teal-bright); opacity: 0.18;
+}
+.welcome-eyebrow {
+  position: relative; font-family: var(--mono); font-size: 13px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--teal); margin-bottom: 10px;
+}
+.welcome-text {
+  position: relative; font-family: var(--display); font-size: 23px; line-height: 1.55;
+  color: var(--ink); max-width: 720px;
+}
+.motif.welcome-art { right: 24px; top: 50%; width: 170px; height: 170px; transform: translateY(-50%); }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (max-width: 760px) {
+  .welcome { padding: 28px 24px; }
+  .welcome-text { font-size: 19px; }
+  .motif.welcome-art { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .welcome { animation: none; } }
+
 
 /* ---------- Group ---------- */
 .scholar { padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; }
