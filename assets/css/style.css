@@ -99,6 +99,20 @@ code, .mono { font-family: var(--mono); font-size: 13px; }
 .icon-link:hover { border-color: var(--teal-bright); color: var(--teal); text-decoration: none; }
 .icon-link i { font-size: 18px; color: var(--teal); width: 20px; text-align: center; }
 .icon-link img { width: 20px; height: 20px; object-fit: contain; }
+
+/* "Name → Dr Name" effect in news */
+.news .was { color: var(--faint); text-decoration-color: var(--amber); text-decoration-thickness: 2px; opacity: 0.7; }
+.news .dr {
+  display: inline-block; font-weight: 700; padding: 0 6px; border-radius: 6px;
+  color: #fff; background: linear-gradient(90deg, var(--teal), var(--amber), var(--teal));
+  background-size: 200% 100%;
+  animation: dr-pop 0.6s cubic-bezier(.3,1.6,.5,1) both, dr-shine 3s linear 0.6s infinite;
+}
+@keyframes dr-pop { from { transform: scale(0.3) rotate(-12deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes dr-shine { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .news .dr { animation: none; } }
+
+
 /* ---------- Welcome card (home page) ---------- */
 .welcome {
   position: relative; overflow: hidden;

@@ -1,0 +1,16 @@
+---
+layout: default
+title: "News"
+permalink: /news/
+kicker: "updates · papers · events"
+heading: "News"
+lead: "Everything that's been happening in the group."
+hero_motif: "chimera"
+---
+<section class="section">
+  <ul class="news">
+    {% for n in site.data.news %}
+      <li><span class="mono muted">{{ n.date }}</span><span>{{ n.text }}</span></li>
+    {% endfor %}
+  </ul>
+</section>

@@ -1,9 +1,60 @@
-# Shown on the home page (first 4). Newest first.
-- date: "2026"
-  text: "New paper: Extreme events scaling in self-organized critical models, J. Stat. Mech."
+# News: shown on the home page (first 4) and on /news/ (all).
+# Newest first: the site shows items in the order they appear here.
+# Text with HTML (links, the Dr effect) must be in 'single quotes'.
+# Items marked [Mon YYYY] need a real date.
+
+# ---------------- 2026 ----------------
+- date: "Mar 2026"
+  text: 'New paper in <a href="https://doi.org/10.1088/1742-5468/ae5a17">J. Stat. Mech.</a>: <i>Extreme events scaling in self-organized critical models</i>'
+- date: "Feb 2026"
+  text: 'Congratulations to <a href="https://quaabd.github.io">Dr Abdul Quadir</a> on joining Guangdong Technion – Israel Institute of Technology (GTIIT) as a Postdoctoral Fellow'
+
+# ---------------- 2025 ----------------
+- date: "Nov 2025"
+  text: 'PhD defended: <s class="was">Ruby Varshney</s> → <span class="dr">Dr</span> Ruby Varshney'
+- date: "Nov 2025"
+  text: 'PhD defended: <s class="was">Abdul Quadir</s> → <span class="dr">Dr</span> Abdul Quadir'
+- date: "Aug 2025"
+  text: 'PhD defended: <s class="was">Yusra A M Saeed</s> → <span class="dr">Dr</span> Yusra A M Saeed'
 - date: "Jul 2025"
-  text: "Lectures at the Summer School on Dynamical Systems and Complexity, UPES Dehradun"
+  text: "Lectures at the Summer School on Dynamical Systems and Complexity (ScDSC-2025), UPES Dehradun"
 - date: "Apr 2025"
   text: "Talk at the 10th Indian Statistical Physics Community Meeting, ICTS Bengaluru"
+
+# ---------------- 2024 ----------------
+- date: "Dec 2024"
+  text: 'New paper in <a href="https://doi.org/10.1103/PhysRevE.110.064215">Phys. Rev. E</a>: <i>Explosive synchronization in coupled stars</i>'
+- date: "Dec 2024"
+  text: 'New paper in <a href="https://doi.org/10.1016/j.jocs.2024.102469">J. Comput. Sci.</a>: <i>Explosive synchronization in interacting star networks</i>'
+- date: "Oct 2024"
+  text: 'New paper in <a href="https://doi.org/10.1140/epjb/s10051-024-00794-1">Eur. Phys. J. B</a>: <i>Neuronal avalanches in level model under the influence of noisy drive</i>'
 - date: "2024"
-  text: "Three PhD theses defended: Yusra A M Saeed, Ruby Varshney and Abdul Quadir"
+  text: "Welcome to S M Shariq Tahir, who joins the group as a PhD student"
+- date: "May 2024"
+  text: 'New paper in <a href="https://doi.org/10.1103/PhysRevE.109.054206">Phys. Rev. E</a>: <i>Explosive transitions in coupled Lorenz oscillators</i>'
+- date: "Mar 2024"
+  text: 'New paper in <a href="https://doi.org/10.1103/PhysRevE.109.034208">Phys. Rev. E</a>: <i>Collective dynamics of coupled Lorenz oscillators near Hopf boundary: Intermittency and chimera states</i>'
+- date: "Jan 2024"
+  text: 'New review in <a href="https://doi.org/10.1209/0295-5075/ad0bc7">Europhys. Lett.</a>: <i>Augmented dynamics of nonlinear systems</i>'
+
+# ---------------- 2023 ----------------
+- date: "2023"
+  text: "Talk at Perspectives in Nonlinear Dynamics (PNLD), IIT Madras, Chennai"
+
+# ---------------- 2022 ----------------
+- date: "2022"
+  text: "Talk at Dynamics Day Delhi, Bennett University, Greater Noida"
+- date: "2022"
+  text: "Congratulations to Dr Anjuman Ara Khatun on joining IIT Mumbai as a Postdoctoral Fellow"
+- date: "Oct 2022"
+  text: 'PhD defended: <s class="was">Anjuman Ara Khatun</s> → <span class="dr">Dr</span> Anjuman Ara Khatun'
+- date: "July 2022"
+  text: 'New paper in <a href="https://doi.org/10.1103/PhysRevE.106.014148">Phys. Rev. E</a>: <i>Finite size scaling of critical avalanches</i>'
+
+# ---------------- 2021 ----------------
+- date: "April 2021"
+  text: 'New paper in <a href="https://doi.org/10.1103/PhysRevE.103.042202">Phys. Rev. E</a>: <i>Controlling chimera states in chaotic oscillator ensemble through linear augmentation</i>'
+- date: "Apr 2021"
+  text: 'New paper in <a href="https://doi.org/10.1016/j.cnsns.2020.105661">Commun. Nonlinear Sci. Numer. Simul.</a>: <i>Chimeras in multivariable coupled Rössler oscillators</i>'
+- date: "2021"
+  text: "Talk at the Conference on Nonlinear Systems and Dynamics (CNSD), SASTRA University, Thanjavur"

@@ -41,10 +41,11 @@ heading: "Dr Haider Hasan Jafri"
 
     <h2 class="spaced">Latest</h2>
     <ul class="news">
-      {% for n in site.data.news limit: 4 %}
+      {% for n in site.data.news limit: 10 %}
         <li><span class="mono muted">{{ n.date }}</span><span>{{ n.text }}</span></li>
       {% endfor %}
     </ul>
+    <a class="more" href="{{ '/news/' | relative_url }}">All news →</a>
   </div>
   <figure class="feature">
     {% include motif.html name="hysteresis" class="feature-art" opacity="0.9" %}

@@ -16,3 +16,5 @@ exclude:
   - assets/cv/README.txt
   - assets/img/README.txt
   - assets/papers/README.txt
+
+timezone: "Asia/Kolkata"

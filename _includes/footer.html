@@ -1,5 +1,5 @@
 <footer class="footer">
   {% include motif.html name="chimera" class="footer-strip" opacity="0.25" %}
   <p>{{ site.data.profile.address }} · <a href="mailto:{{ site.data.profile.email }}">{{ site.data.profile.email }}</a></p>
-  <p class="small">© {{ site.time | date: "%Y" }} {{ site.data.profile.name }}</p>
+  <p class="small">© {{ site.time | date: "%Y" }} {{ site.data.profile.name }} · Last updated: {{ site.time | date: "%b %d %Y" }}</p>
 </footer>
